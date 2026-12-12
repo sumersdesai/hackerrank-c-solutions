@@ -79,6 +79,10 @@ int sort_by_length(const char *a, const char *b) {
   }
 }
 
+/*
+ * Uses one generic bubble sort to sort the elements
+ *
+ */
 void string_sort(char **arr, const int len,
                  int (*cmp_func)(const char *a, const char *b)) {
   int swapped = 0;
